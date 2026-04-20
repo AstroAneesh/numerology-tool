@@ -16,11 +16,16 @@
     <main class="page-shell">
       <section class="card">
         <div class="hero">
+          <img
+            class="brand-logo"
+            src="{{ url_for('static', filename='logo.png') }}"
+            alt="Astro Aneesh logo"
+          />
           <p class="eyebrow">Numerology</p>
           <h1>Find Your Numerology Numbers</h1>
           <p class="subtitle">
-            Enter your full name and date of birth to see your Life Path Number,
-            Chaldean Name Number, and short interpretations.
+            Enter your full name and date of birth to see your Basic Number,
+            Life Path Number, Chaldean Name Number, and short interpretations.
           </p>
         </div>
 
@@ -56,6 +61,12 @@
           <p class="result-label">Result for {{ result.full_name }}</p>
           <p class="result-date">Born on {{ result.date_of_birth }}</p>
           <div class="result-grid">
+            <article class="result-panel">
+              <p class="panel-label">Basic Number</p>
+              <div class="number-badge">{{ result.basic_number }}</div>
+              <p class="interpretation">{{ result.basic_interpretation }}</p>
+            </article>
+
             <article class="result-panel">
               <p class="panel-label">Life Path Number</p>
               <div class="number-badge">{{ result.life_path_number }}</div>

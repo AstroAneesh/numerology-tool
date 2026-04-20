@@ -3,8 +3,16 @@ from datetime import datetime
 
 from flask import Flask, render_template, request
 
-from interpretations import CHALDEAN_INTERPRETATIONS, LIFE_PATH_INTERPRETATIONS
-from numerology import calculate_chaldean_name_number, calculate_life_path_number
+from interpretations import (
+    BASIC_NUMBER_INTERPRETATIONS,
+    CHALDEAN_INTERPRETATIONS,
+    LIFE_PATH_INTERPRETATIONS,
+)
+from numerology import (
+    calculate_basic_number,
+    calculate_chaldean_name_number,
+    calculate_life_path_number,
+)
 
 
 app = Flask(__name__)
@@ -26,11 +34,17 @@ def index():
         else:
             try:
                 parsed_date = datetime.strptime(date_of_birth, "%Y-%m-%d").date()
+                basic_number = calculate_basic_number(parsed_date)
                 life_path_number = calculate_life_path_number(parsed_date)
                 chaldean_name_number = calculate_chaldean_name_number(full_name)
                 result = {
                     "full_name": full_name,
                     "date_of_birth": parsed_date.strftime("%B %d, %Y"),
+                    "basic_number": basic_number,
+                    "basic_interpretation": BASIC_NUMBER_INTERPRETATIONS.get(
+                        basic_number,
+                        "This number reflects your natural instinctive style and everyday personality.",
+                    ),
                     "life_path_number": life_path_number,
                     "life_path_interpretation": LIFE_PATH_INTERPRETATIONS.get(
                         life_path_number,

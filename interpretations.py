@@ -14,6 +14,22 @@ LIFE_PATH_INTERPRETATIONS = {
 }
 
 
+BASIC_NUMBER_INTERPRETATIONS = {
+    1: "Your Basic or Psychic Number shows initiative, self-confidence, and a direct way of approaching life.",
+    2: "This number suggests emotional sensitivity, diplomacy, and a natural ability to work with others.",
+    3: "Your basic number reflects creativity, optimism, and a strong urge to express yourself openly.",
+    4: "This number points to discipline, practicality, and a grounded, methodical mindset.",
+    5: "Your psychic number suggests adaptability, curiosity, and a love of variety and movement.",
+    6: "This number reflects care, responsibility, harmony, and a nurturing influence in daily life.",
+    7: "Your basic number highlights introspection, analysis, and a thoughtful inner nature.",
+    8: "This number suggests ambition, endurance, determination, and a serious approach to goals.",
+    9: "Your psychic number reflects compassion, courage, intensity, and a desire to help others.",
+    11: "This master vibration suggests heightened intuition, inspiration, and a strong inner calling.",
+    22: "This master vibration points to practical vision, responsibility, and the power to build something meaningful.",
+    33: "This master vibration reflects service, compassion, and a deeply uplifting presence.",
+}
+
+
 CHALDEAN_INTERPRETATIONS = {
     1: "Your Chaldean name number points to individuality, bold initiative, and a desire to make your own mark.",
     2: "This number suggests sensitivity, cooperation, and a gentle but intuitive personal energy.",

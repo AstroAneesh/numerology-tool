@@ -40,6 +40,10 @@ def calculate_life_path_number(date_of_birth) -> int:
     return reduce_number(total)
 
 
+def calculate_basic_number(date_of_birth) -> int:
+    return reduce_number(date_of_birth.day)
+
+
 def calculate_chaldean_name_number(full_name: str) -> int:
     total = 0
 
